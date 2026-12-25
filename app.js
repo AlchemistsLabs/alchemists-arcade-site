@@ -25,114 +25,6 @@ const commands = [
     "admin": false
   },
   {
-    "name": "join",
-    "description": "Join your voice channel",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "play",
-    "description": "Search or queue a track",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "queue",
-    "description": "Show the music queue",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "skip",
-    "description": "Play the next queued track",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "pause",
-    "description": "Pause music",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "resume",
-    "description": "Resume music",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "stop",
-    "description": "Stop playback",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "leave",
-    "description": "Disconnect the radio",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "volume",
-    "description": "Set shared volume from 0 to 100",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "mute",
-    "description": "Mute radio",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "unmute",
-    "description": "Unmute radio",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "now",
-    "description": "Show what is playing",
-    "category": "Music",
-    "admin": false
-  },
-  {
-    "name": "setintro",
-    "description": "Upload your own permitted MP3 WAV or OGG intro",
-    "category": "Intros",
-    "admin": false
-  },
-  {
-    "name": "introtest",
-    "description": "Test your personal intro",
-    "category": "Intros",
-    "admin": false
-  },
-  {
-    "name": "myintro",
-    "description": "View your stored intro",
-    "category": "Intros",
-    "admin": false
-  },
-  {
-    "name": "removeintro",
-    "description": "Archive your active custom intro",
-    "category": "Intros",
-    "admin": false
-  },
-  {
-    "name": "freegames",
-    "description": "List free game offers",
-    "category": "Games",
-    "admin": false
-  },
-  {
-    "name": "price",
-    "description": "Search for PC game prices",
-    "category": "Games",
-    "admin": false
-  },
-  {
     "name": "gameadd",
     "description": "Add a game to this server list",
     "category": "Games",
@@ -157,6 +49,12 @@ const commands = [
     "admin": false
   },
   {
+    "name": "watchremove",
+    "description": "Remove your own watchlist entry or manage the server list",
+    "category": "Games",
+    "admin": false
+  },
+  {
     "name": "rank",
     "description": "View your player rank",
     "category": "Progress",
@@ -175,38 +73,14 @@ const commands = [
     "admin": false
   },
   {
-    "name": "ask",
-    "description": "Ask Gemini; your request is sent to Google",
-    "category": "AI",
-    "admin": false
-  },
-  {
-    "name": "aion",
-    "description": "Enable explicit AI commands",
-    "category": "AI",
-    "admin": true
-  },
-  {
-    "name": "aioff",
-    "description": "Disable AI for this server",
-    "category": "AI",
-    "admin": true
-  },
-  {
     "name": "setup",
-    "description": "Configure Arcade: basic or full",
+    "description": "Configure the core Arcade menu",
     "category": "Admin",
     "admin": true
   },
   {
     "name": "checkpermissions",
     "description": "Check Arcade channel permissions without changing anything",
-    "category": "Admin",
-    "admin": true
-  },
-  {
-    "name": "repair",
-    "description": "Repair eligible bot permissions in one selected channel",
     "category": "Admin",
     "admin": true
   },
@@ -241,18 +115,6 @@ const commands = [
     "admin": true
   },
   {
-    "name": "introson",
-    "description": "Enable automatic entry intros",
-    "category": "Admin",
-    "admin": true
-  },
-  {
-    "name": "introsoff",
-    "description": "Disable automatic entry intros",
-    "category": "Admin",
-    "admin": true
-  },
-  {
     "name": "privacy",
     "description": "See what Arcade stores and how to manage it",
     "category": "Privacy",
@@ -273,12 +135,6 @@ const commands = [
   {
     "name": "xpprivacy",
     "description": "Enable or disable future XP collection for yourself",
-    "category": "Privacy",
-    "admin": false
-  },
-  {
-    "name": "purgeintro",
-    "description": "Permanently delete your own uploaded intro and archives",
     "category": "Privacy",
     "admin": false
   }
@@ -396,10 +252,10 @@ document.querySelectorAll("[data-filter]").forEach(button => button.addEventList
   $("#commands").scrollIntoView({block:"start"});
 }));
 const modes = {
-  music: {label:"FM / AUTO DJ", title:"Music Lounge", description:"Join, queue a track and tune the volume.", command:"/join", symbol:"♫"},
-  games: {label:"GAMES / RADAR", title:"Free Game Radar", description:"Find available game giveaways and deals.", command:"/freegames", symbol:"◇ ◇ ◇"},
-  xp: {label:"PLAYER / PROGRESS", title:"Achievement Vault", description:"Check your server rank and milestones.", command:"/achievements", symbol:"★ ★ ★"},
-  ai: {label:"AI / OPTIONAL", title:"AION Assistant", description:"Ask a question when Gemini is enabled.", command:"/ask", symbol:"✦ ✦ ✦"}
+  arcade: {label:"ARCADE / CORE",title:"Arcade Hub",description:"Open the interactive Arcade menu.",command:"/menu",symbol:"▦ ▦ ▦"},
+  games: {label:"GAMES / COMMUNITY",title:"Game Vault",description:"Explore the shared game list.",command:"/gamelist",symbol:"◇ ◇ ◇"},
+  xp: {label:"PLAYER / PROGRESS",title:"Achievement Vault",description:"Check your server rank and milestones. XP is opt-in.",command:"/achievements",symbol:"★ ★ ★"},
+  privacy: {label:"PRIVACY / CONTROL",title:"Your Data",description:"Learn how to access and delete covered local records.",command:"/privacy",symbol:"▣ ▣ ▣"}
 };
 function renderMode(name) {
   const mode = modes[name];
