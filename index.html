@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alchemists Arcade is a retro gaming Discord community bot with radio, personal voice intros, free game alerts, XP, optional AI and Smart Setup. Currently in private beta.">
+  <meta name="theme-color" content="#0b0c1c">
+  <meta property="og:title" content="Alchemists Arcade · Your server. Your arcade.">
+  <meta property="og:description" content="Music, games, voice intros and community tools. An independent retro gaming Discord bot in private beta.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+  <title>Alchemists Arcade | Play · Connect · Level Up</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#main" aria-label="Alchemists Arcade home">
+      <img src="assets/icon.png" width="46" height="46" alt="">
+      <span><strong>ALCHEMISTS<span class="brand-cyan"> ARCADE</span></strong><small>BY ALCHEMISTSLABS</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">MENU <span aria-hidden="true">☰</span></button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#commands">Commands</a><a href="#updates">Updates</a>
+      <a class="nav-support" href="https://buymeacoffee.com/alchemistslabs" target="_blank" rel="noopener noreferrer">♥ Support</a>
+    </nav>
+    <a class="button button-outline header-cta" href="#access">Beta access <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero shell" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="build-status"><span class="status-light"></span> PRIVATE BETA <span class="build-sep">/</span> V7.0.0-beta.11</p>
+      <h1 id="hero-title">YOUR SERVER.<br><span>YOUR ARCADE.</span></h1>
+      <p class="hero-description">Turn your Discord community into a retro gaming hub. Music, personal voice intros, free game alerts, XP, optional AI and more — all under one roof.</p>
+      <div class="hero-actions">
+        <a class="button button-gold" href="#features">Explore the arcade <span aria-hidden="true">▸</span></a>
+        <a class="button button-outline" href="#commands">View commands</a>
+      </div>
+      <p class="hero-note">Public installation is not available yet. <a href="#access">Release status →</a></p>
+    </div>
+    <div class="machine" aria-label="Interactive arcade feature preview">
+      <div class="cabinet-top"><span class="bolt"></span><span>ALCHEMISTS / ARCADE SYSTEM</span><span class="bolt"></span></div>
+      <div class="marquee"><img src="assets/banner.png" alt="Alchemists Arcade pixel-art banner: Play, Connect, Level Up" width="2172" height="724"></div>
+      <div class="screen">
+        <div class="screen-top"><span>SELECT MODE</span><span class="preview-dot">● INTERACTIVE PREVIEW</span></div>
+        <div class="screen-content">
+          <div class="screen-buttons" role="group" aria-label="Feature preview">
+            <button type="button" class="mode active" aria-pressed="true" data-mode="music"><span aria-hidden="true">♫</span> MUSIC</button>
+            <button type="button" class="mode" aria-pressed="false" data-mode="games"><span aria-hidden="true">◆</span> GAMES</button>
+            <button type="button" class="mode" aria-pressed="false" data-mode="xp"><span aria-hidden="true">★</span> XP</button>
+            <button type="button" class="mode" aria-pressed="false" data-mode="ai"><span aria-hidden="true">✦</span> AI</button>
+          </div>
+          <div id="screen-panel" class="screen-panel" aria-live="polite">
+            <p class="screen-label">FM / AUTO DJ</p>
+            <h2>Music Lounge</h2>
+            <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p>Join, queue a track and tune the volume.</p>
+            <button type="button" class="screen-command" data-copy="/join">/join <span>COPY</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="cabinet-base"><div class="speaker" aria-hidden="true"></div><span>PLAY · CONNECT · LEVEL UP</span><div class="cabinet-buttons" aria-hidden="true"><i></i><i></i></div></div>
+    </div>
+  </section>
+  <div class="stats-bar">
+    <div class="shell stats-inner">
+      <div><strong>47</strong><span>SLASH COMMANDS</span></div>
+      <div><strong>9</strong><span>FEATURE MODULES</span></div>
+      <div><strong>V7</strong><span>COMMUNITY BETA</span></div>
+      <div><strong>FREE</strong><span>VOLUNTARY SUPPORT</span></div>
+    </div>
+  </div>
+  <section id="features" class="section shell" aria-labelledby="features-title">
+    <div class="section-head"><div><p class="eyebrow">THE ARCADE</p><h2 id="features-title">Everything in one hub.</h2></div><p>Built for communities that play, listen and grow together.</p></div>
+    <div class="feature-grid">
+      <article class="feature gold"><div class="feature-icon" aria-hidden="true">▦</div><h3>Arcade Hub</h3><p>Interactive retro menus and quick access to community tools.</p><button class="feature-link" type="button" data-filter="Arcade">View commands →</button></article>
+      <article class="feature teal"><div class="feature-icon" aria-hidden="true">♫</div><h3>Music & Radio</h3><p>Music Lounge, Auto DJ, queue, playback and volume controls.</p><button class="feature-link" type="button" data-filter="Music">View commands →</button></article>
+      <article class="feature red"><div class="feature-icon" aria-hidden="true">◉</div><h3>Voice Intros</h3><p>Upload an authorized personal intro and opt in to voice-entry playback.</p><button class="feature-link" type="button" data-filter="Intros">View commands →</button></article>
+      <article class="feature teal"><div class="feature-icon" aria-hidden="true">◇</div><h3>Free Game Radar</h3><p>Free game alerts and price discovery from external feeds.</p><button class="feature-link" type="button" data-filter="Games">View commands →</button></article>
+      <article class="feature gold"><div class="feature-icon" aria-hidden="true">★</div><h3>XP & Achievements</h3><p>Server ranks, leaderboards and milestones as your community grows.</p><button class="feature-link" type="button" data-filter="Progress">View commands →</button></article>
+      <article class="feature red"><div class="feature-icon" aria-hidden="true">▶</div><h3>Cinema & Gaming</h3><p>Shared watchlists, game lists and community activities.</p><button class="feature-link" type="button" data-filter="Games">View commands →</button></article>
+      <article class="feature gold"><div class="feature-icon" aria-hidden="true">✦</div><h3>AI Assistant</h3><p>Optional Gemini-powered answers for explicit requests.</p><button class="feature-link" type="button" data-filter="AI">View commands →</button></article>
+      <article class="feature teal"><div class="feature-icon" aria-hidden="true">⚙</div><h3>Smart Setup</h3><p>Guided setup, permission checks and confirmed channel repairs.</p><button class="feature-link" type="button" data-filter="Admin">View commands →</button></article>
+      <article class="feature gold"><div class="feature-icon" aria-hidden="true">▣</div><h3>Privacy Controls</h3><p>Private export, covered-record deletion and XP preferences.</p><button class="feature-link" type="button" data-filter="Privacy">View commands →</button></article>
+    </div>
+    <p class="section-note">Some features require host approval, server permissions, setup and external services.</p>
+  </section>
+  <section id="commands" class="section section-band" aria-labelledby="commands-title">
+    <div class="shell">
+      <div class="section-head"><div><p class="eyebrow">COMMAND CENTER</p><h2 id="commands-title">Find your next move.</h2></div><p>Search all 47 slash commands defined in the current beta.</p></div>
+      <div class="command-console">
+        <div class="command-tools">
+          <label for="command-search" class="search-wrap"><span aria-hidden="true">⌕</span><input id="command-search" placeholder="Search a command or feature..." type="search" autocomplete="off"></label>
+          <span id="results-count" class="result-count" aria-live="polite">47 commands</span>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Command categories"></div>
+        <div id="command-list" class="command-list"></div>
+        <noscript><p>Enable JavaScript to search the command catalog. Start with /menu, /ping, /version and /checkpermissions in an approved test server.</p></noscript>
+        <div class="console-footer"><span>Commands are subject to server and feature permissions.</span><button type="button" id="show-more" class="button button-small button-outline">Show all commands ↓</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="updates" class="section shell" aria-labelledby="updates-title">
+    <div class="section-head"><div><p class="eyebrow">DEVELOPMENT</p><h2 id="updates-title">The next level.</h2></div><p>Follow the beta as Arcade gets ready for wider release.</p></div>
+    <div class="development-grid">
+      <div class="changelog">
+        <h3>Release notes</h3>
+        <details open><summary><span><b>V7 Beta 11</b><small>Smart Setup</small></span><i class="current">CURRENT</i></summary><p>47 slash commands, channel selection, permission diagnostics, optional bot-only repair and tracked menu reuse. Offline regression tests passed; the first approved server completed live setup.</p></details>
+        <details><summary><span><b>V7 Beta 10</b><small>Support & Branding</small></span></summary><p>Original pixel-art branding, menu refresh and optional external support links.</p></details>
+        <details><summary><span><b>V7 Beta 9</b><small>Privacy Controls</small></span></summary><p>Private data notices, local export and covered-record deletion, plus XP opt-out.</p></details>
+        <details><summary><span><b>V7 Beta 8</b><small>Resource Safety</small></span></summary><p>Voice connection limits, command throttling, audio storage quotas and AI daily limits.</p></details>
+      </div>
+      <div class="roadmap">
+        <h3>Roadmap to V7.0</h3>
+        <ol>
+          <li class="done"><span aria-hidden="true">✓</span><div><b>Private beta & GitHub</b><small>Repository, updater and test application</small></div></li>
+          <li class="done"><span aria-hidden="true">✓</span><div><b>Project presentation</b><small>Brand identity and README</small></div></li>
+          <li class="working"><span aria-hidden="true">●</span><div><b>Official website</b><small>Prepared for GitHub Pages</small></div></li>
+          <li><span aria-hidden="true">○</span><div><b>Privacy Policy & Terms</b><small>Review pending</small></div></li>
+          <li><span aria-hidden="true">○</span><div><b>Security & multi-server stability</b><small>Live validation and release audit</small></div></li>
+          <li><span aria-hidden="true">○</span><div><b>Public invite & App Directory</b><small>After launch readiness review</small></div></li>
+          <li><span aria-hidden="true">○</span><div><b>V7.0 public release</b><small>Date not announced</small></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section id="access" class="section section-band" aria-labelledby="access-title">
+    <div class="shell access-grid">
+      <div><p class="eyebrow">ACCESS</p><h2 id="access-title">Almost time to play.</h2><p>Alchemists Arcade is currently limited to approved beta servers. A public Add to Discord link will be available only after the release checks are complete.</p><a class="button button-outline" href="https://github.com/AlchemistsLabs" target="_blank" rel="noopener noreferrer">AlchemistsLabs on GitHub ↗</a></div>
+      <div class="access-card">
+        <div class="access-title"><span class="status-light"></span><strong>PRIVATE BETA</strong></div>
+        <dl><div><dt>Current test build</dt><dd>V7.0.0-beta.11</dd></div><div><dt>Public installation</dt><dd class="pending">Not available</dd></div><div><dt>Bot source repository</dt><dd>Private</dd></div><div><dt>App Directory</dt><dd>Not listed</dd></div></dl>
+        <p>For approved servers: run <code>/checkpermissions</code> and <code>/setup</code> with the appropriate server rights. No Administrator permission required for standard setup.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell faq-section" aria-labelledby="faq-title">
+    <div class="section-head"><div><h2 id="faq-title">Frequently asked.</h2></div></div>
+    <div class="faq-grid">
+      <details><summary>Can I add Arcade to my server?</summary><p>Not yet through a public invite. The beta is for individually approved servers.</p></details>
+      <details><summary>Do I have to donate?</summary><p>No. Support is voluntary, and no beta features require a donation.</p></details>
+      <details><summary>Does AI read everything I type?</summary><p>Approved guest beta servers use explicit AI requests. When enabled, those prompts are sent to Gemini. Avoid entering sensitive information.</p></details>
+      <details><summary>What about privacy and terms?</summary><p>Final policies are pending. The beta includes scoped privacy controls, and a full review is required before public launch. <a href="release-notice.html">Read the release notice.</a></p></details>
+    </div>
+  </section>
+  <section id="support" class="support-section shell">
+    <div class="support-panel"><img src="assets/icon.png" width="104" height="104" alt="Arcade alchemy flask and joystick emblem"><div><h2>Keep the arcade alive.</h2><p>Voluntary support helps AlchemistsLabs with hosting, development and maintenance.</p></div><a class="button button-gold" href="https://buymeacoffee.com/alchemistslabs" target="_blank" rel="noopener noreferrer">♥ Buy us a coffee ↗</a></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-inner"><div><strong>ALCHEMISTS<span class="brand-cyan"> ARCADE</span></strong><p>By AlchemistsLabs · PLAY · CONNECT · LEVEL UP</p></div><div class="footer-links"><a href="release-notice.html">Release & privacy notice</a><a href="https://github.com/AlchemistsLabs" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#main">Back to top ↑</a></div></div>
+  <div class="shell footnote">Independent project. Not affiliated with Discord, Google or media providers. © 2026 AlchemistsLabs.</div>
+</footer>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
